@@ -1,0 +1,2842 @@
+{
+ "policy": "heuristic_lift",
+ "task": "lift",
+ "when": "2026-12-05T19:01:52",
+ "sets": {
+  "single_cube": {
+   "success_rate": 1.0,
+   "grasp_rate": 1.0,
+   "scenes": 50,
+   "episodes": [
+    {
+     "scene": "single_cube/000",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_cube/001",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_cube/002",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_cube/003",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_cube/004",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_cube/005",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_cube/006",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_cube/007",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_cube/008",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_cube/009",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_cube/010",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_cube/011",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_cube/012",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_cube/013",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_cube/014",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_cube/015",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_cube/016",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_cube/017",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_cube/018",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_cube/019",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_cube/020",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_cube/021",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_cube/022",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_cube/023",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_cube/024",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_cube/025",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_cube/026",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_cube/027",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_cube/028",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_cube/029",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_cube/030",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_cube/031",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_cube/032",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_cube/033",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_cube/034",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_cube/035",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_cube/036",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_cube/037",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_cube/038",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_cube/039",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_cube/040",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_cube/041",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_cube/042",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_cube/043",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_cube/044",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_cube/045",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_cube/046",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_cube/047",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_cube/048",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_cube/049",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    }
+   ]
+  },
+  "single_object": {
+   "success_rate": 0.62,
+   "grasp_rate": 0.98,
+   "scenes": 100,
+   "episodes": [
+    {
+     "scene": "single_object/000",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/001",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/002",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/003",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/004",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/005",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/006",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/007",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/008",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/009",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/010",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/011",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/012",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/013",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/014",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/015",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/016",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/017",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/018",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/019",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/020",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/021",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/022",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/023",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/024",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/025",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/026",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/027",
+     "success": false,
+     "grasped": false,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/028",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/029",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/030",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/031",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/032",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/033",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/034",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/035",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/036",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/037",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/038",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/039",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/040",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/041",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/042",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/043",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/044",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/045",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/046",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/047",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/048",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/049",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/050",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/051",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/052",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/053",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/054",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/055",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/056",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/057",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/058",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/059",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/060",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/061",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/062",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/063",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/064",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/065",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/066",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/067",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/068",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/069",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/070",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/071",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/072",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/073",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/074",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/075",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/076",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/077",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/078",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/079",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/080",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/081",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/082",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/083",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/084",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/085",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/086",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/087",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/088",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/089",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/090",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/091",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/092",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/093",
+     "success": false,
+     "grasped": false,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/094",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/095",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/096",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/097",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/098",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "single_object/099",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    }
+   ]
+  },
+  "multi_object": {
+   "success_rate": 0.62,
+   "grasp_rate": 1.0,
+   "scenes": 100,
+   "episodes": [
+    {
+     "scene": "multi_object/000",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "multi_object/001",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 2
+    },
+    {
+     "scene": "multi_object/002",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "multi_object/003",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "multi_object/004",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 3
+    },
+    {
+     "scene": "multi_object/005",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 2
+    },
+    {
+     "scene": "multi_object/006",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 2
+    },
+    {
+     "scene": "multi_object/007",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "multi_object/008",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "multi_object/009",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "multi_object/010",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 2
+    },
+    {
+     "scene": "multi_object/011",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "multi_object/012",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 3
+    },
+    {
+     "scene": "multi_object/013",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "multi_object/014",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "multi_object/015",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "multi_object/016",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "multi_object/017",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 2
+    },
+    {
+     "scene": "multi_object/018",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 2
+    },
+    {
+     "scene": "multi_object/019",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 2
+    },
+    {
+     "scene": "multi_object/020",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 3
+    },
+    {
+     "scene": "multi_object/021",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 3
+    },
+    {
+     "scene": "multi_object/022",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "multi_object/023",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 3
+    },
+    {
+     "scene": "multi_object/024",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "multi_object/025",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "multi_object/026",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 2
+    },
+    {
+     "scene": "multi_object/027",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "multi_object/028",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 2
+    },
+    {
+     "scene": "multi_object/029",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "multi_object/030",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "multi_object/031",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "multi_object/032",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 2
+    },
+    {
+     "scene": "multi_object/033",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "multi_object/034",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 2
+    },
+    {
+     "scene": "multi_object/035",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "multi_object/036",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "multi_object/037",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "multi_object/038",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 3
+    },
+    {
+     "scene": "multi_object/039",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 2
+    },
+    {
+     "scene": "multi_object/040",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 3
+    },
+    {
+     "scene": "multi_object/041",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 3
+    },
+    {
+     "scene": "multi_object/042",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 3
+    },
+    {
+     "scene": "multi_object/043",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 2
+    },
+    {
+     "scene": "multi_object/044",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 2
+    },
+    {
+     "scene": "multi_object/045",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "multi_object/046",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "multi_object/047",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "multi_object/048",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "multi_object/049",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "multi_object/050",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "multi_object/051",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "multi_object/052",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "multi_object/053",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "multi_object/054",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "multi_object/055",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "multi_object/056",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "multi_object/057",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 2
+    },
+    {
+     "scene": "multi_object/058",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "multi_object/059",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "multi_object/060",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "multi_object/061",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "multi_object/062",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "multi_object/063",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "multi_object/064",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "multi_object/065",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "multi_object/066",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 2
+    },
+    {
+     "scene": "multi_object/067",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 3
+    },
+    {
+     "scene": "multi_object/068",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 3
+    },
+    {
+     "scene": "multi_object/069",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "multi_object/070",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "multi_object/071",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 3
+    },
+    {
+     "scene": "multi_object/072",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "multi_object/073",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 3
+    },
+    {
+     "scene": "multi_object/074",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 2
+    },
+    {
+     "scene": "multi_object/075",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 2
+    },
+    {
+     "scene": "multi_object/076",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 2
+    },
+    {
+     "scene": "multi_object/077",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 2
+    },
+    {
+     "scene": "multi_object/078",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "multi_object/079",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 2
+    },
+    {
+     "scene": "multi_object/080",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 3
+    },
+    {
+     "scene": "multi_object/081",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "multi_object/082",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "multi_object/083",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 2
+    },
+    {
+     "scene": "multi_object/084",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "multi_object/085",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "multi_object/086",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "multi_object/087",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 2
+    },
+    {
+     "scene": "multi_object/088",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 2
+    },
+    {
+     "scene": "multi_object/089",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "multi_object/090",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "multi_object/091",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 3
+    },
+    {
+     "scene": "multi_object/092",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 2
+    },
+    {
+     "scene": "multi_object/093",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "multi_object/094",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "multi_object/095",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "multi_object/096",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "multi_object/097",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 3
+    },
+    {
+     "scene": "multi_object/098",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 3
+    },
+    {
+     "scene": "multi_object/099",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    }
+   ]
+  },
+  "hard": {
+   "success_rate": 0.24,
+   "grasp_rate": 0.95,
+   "scenes": 100,
+   "episodes": [
+    {
+     "scene": "hard/000",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "hard/001",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "hard/002",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "hard/003",
+     "success": false,
+     "grasped": false,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "hard/004",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "hard/005",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "hard/006",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "hard/007",
+     "success": false,
+     "grasped": false,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "hard/008",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "hard/009",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "hard/010",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "hard/011",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "hard/012",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "hard/013",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "hard/014",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "hard/015",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "hard/016",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "hard/017",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "hard/018",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "hard/019",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "hard/020",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "hard/021",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "hard/022",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "hard/023",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "hard/024",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "hard/025",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "hard/026",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "hard/027",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "hard/028",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "hard/029",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "hard/030",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "hard/031",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "hard/032",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "hard/033",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "hard/034",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "hard/035",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "hard/036",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "hard/037",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "hard/038",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "hard/039",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "hard/040",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "hard/041",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "hard/042",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "hard/043",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "hard/044",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "hard/045",
+     "success": false,
+     "grasped": false,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "hard/046",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "hard/047",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "hard/048",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "hard/049",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "hard/050",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "hard/051",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "hard/052",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "hard/053",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "hard/054",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "hard/055",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "hard/056",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "hard/057",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "hard/058",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "hard/059",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "hard/060",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "hard/061",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "hard/062",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "hard/063",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "hard/064",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "hard/065",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "hard/066",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "hard/067",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "hard/068",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "hard/069",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "hard/070",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "hard/071",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "hard/072",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "hard/073",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "hard/074",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "hard/075",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "hard/076",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "hard/077",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "hard/078",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "hard/079",
+     "success": false,
+     "grasped": false,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "hard/080",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "hard/081",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "hard/082",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "hard/083",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "hard/084",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "hard/085",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "hard/086",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "hard/087",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "hard/088",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "hard/089",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "hard/090",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "hard/091",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "hard/092",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "hard/093",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "hard/094",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "hard/095",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 5
+    },
+    {
+     "scene": "hard/096",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "hard/097",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "hard/098",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 4
+    },
+    {
+     "scene": "hard/099",
+     "success": false,
+     "grasped": false,
+     "lost": false,
+     "n_objects": 4
+    }
+   ]
+  },
+  "out_of_distribution": {
+   "success_rate": 0.52,
+   "grasp_rate": 1.0,
+   "scenes": 50,
+   "episodes": [
+    {
+     "scene": "out_of_distribution/000",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 3
+    },
+    {
+     "scene": "out_of_distribution/001",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "out_of_distribution/002",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 3
+    },
+    {
+     "scene": "out_of_distribution/003",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 3
+    },
+    {
+     "scene": "out_of_distribution/004",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "out_of_distribution/005",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 3
+    },
+    {
+     "scene": "out_of_distribution/006",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "out_of_distribution/007",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "out_of_distribution/008",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "out_of_distribution/009",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 2
+    },
+    {
+     "scene": "out_of_distribution/010",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "out_of_distribution/011",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 2
+    },
+    {
+     "scene": "out_of_distribution/012",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 2
+    },
+    {
+     "scene": "out_of_distribution/013",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 2
+    },
+    {
+     "scene": "out_of_distribution/014",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 3
+    },
+    {
+     "scene": "out_of_distribution/015",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 3
+    },
+    {
+     "scene": "out_of_distribution/016",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 2
+    },
+    {
+     "scene": "out_of_distribution/017",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "out_of_distribution/018",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 3
+    },
+    {
+     "scene": "out_of_distribution/019",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 2
+    },
+    {
+     "scene": "out_of_distribution/020",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 3
+    },
+    {
+     "scene": "out_of_distribution/021",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "out_of_distribution/022",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "out_of_distribution/023",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 3
+    },
+    {
+     "scene": "out_of_distribution/024",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "out_of_distribution/025",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "out_of_distribution/026",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 2
+    },
+    {
+     "scene": "out_of_distribution/027",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 2
+    },
+    {
+     "scene": "out_of_distribution/028",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 3
+    },
+    {
+     "scene": "out_of_distribution/029",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 3
+    },
+    {
+     "scene": "out_of_distribution/030",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 3
+    },
+    {
+     "scene": "out_of_distribution/031",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 3
+    },
+    {
+     "scene": "out_of_distribution/032",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "out_of_distribution/033",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 3
+    },
+    {
+     "scene": "out_of_distribution/034",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 2
+    },
+    {
+     "scene": "out_of_distribution/035",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 3
+    },
+    {
+     "scene": "out_of_distribution/036",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 3
+    },
+    {
+     "scene": "out_of_distribution/037",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 2
+    },
+    {
+     "scene": "out_of_distribution/038",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 3
+    },
+    {
+     "scene": "out_of_distribution/039",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 2
+    },
+    {
+     "scene": "out_of_distribution/040",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "out_of_distribution/041",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 3
+    },
+    {
+     "scene": "out_of_distribution/042",
+     "success": true,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 2
+    },
+    {
+     "scene": "out_of_distribution/043",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "out_of_distribution/044",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 3
+    },
+    {
+     "scene": "out_of_distribution/045",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 1
+    },
+    {
+     "scene": "out_of_distribution/046",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 2
+    },
+    {
+     "scene": "out_of_distribution/047",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 3
+    },
+    {
+     "scene": "out_of_distribution/048",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 3
+    },
+    {
+     "scene": "out_of_distribution/049",
+     "success": false,
+     "grasped": true,
+     "lost": false,
+     "n_objects": 3
+    }
+   ]
+  }
+ }
+}

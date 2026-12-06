@@ -1,0 +1,23 @@
+{
+  "name": "day4_lift_fixed",
+  "notes": "Day 4 CPU baseline: one cube, always in the middle of the bin, square on. Task: lift it 10 cm.",
+  "env": {
+    "task": "lift",
+    "randomize": false,
+    "max_episode_steps": 100
+  },
+  "n_envs": 4,
+  "total_timesteps": 600000,
+  "seed": 0,
+  "ppo": {
+    "learning_rate": 0.0003,
+    "n_steps": 512,
+    "batch_size": 256,
+    "n_epochs": 10,
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "clip_range": 0.2,
+    "ent_coef": 0.0,
+    "policy_kwargs": {"net_arch": [256, 256], "log_std_init": -0.5}
+  }
+}

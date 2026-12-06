@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+.venv*/
+venv/
+
+# Downloaded robot models (cloned separately, see README)
+envs/assets/mujoco_menagerie/
+
+# Large outputs: keep them out of git, store on Drive / Kaggle / HF Hub
+videos/*.mp4
+runs/
+checkpoints/
+*.zip
+*.pt
+*.parquet
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Local extras
+Claude outputs/
+.pytest_cache/
+MUJOCO_LOG.TXT
+evals/results/brax_*.json

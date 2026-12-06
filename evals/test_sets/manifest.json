@@ -1,0 +1,9 @@
+{
+ "files": {
+  "single_cube.json": "b29b750377a64b3688fe761d03a8f3d97ec35b1021af3b2b13f1ae103f3e6b50",
+  "single_object.json": "4efeaea6babbd809b3dc2b90eeaf5e3f7421d319ed57b22c9c37ae99c03884da",
+  "multi_object.json": "fc8348098cf8f21832663055612e73a10f0baff4726967b8417af4df83b82046",
+  "hard.json": "ded18904eb8d80a129c7a026e7f949ebca021952f44c0dd6196da06b16f32a21",
+  "out_of_distribution.json": "70e3b12c466f8ac5fa568b4110733849011ce37c0b6362aecfc5ce9c0542c3c2"
+ }
+}

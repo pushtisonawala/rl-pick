@@ -1,0 +1,79 @@
+{
+  "name": "day5_random_lift",
+  "notes": "Day 5 setting: everything random (1-5 objects, boxes and spheres, sizes, mass, friction, damping, noise, delay), lift the red target, wrist turn action. Meant for GPU training (Day 6+); runs on CPU too but slowly.",
+  "env": {
+    "task": "lift",
+    "randomize": true,
+    "yaw_action": true,
+    "max_episode_steps": 150,
+    "params": {
+      "bin_inner_size": [
+        0.36,
+        0.36
+      ],
+      "n_objects": 5,
+      "min_objects": 1,
+      "shapes": [
+        "box",
+        "sphere"
+      ],
+      "shape_probs": [
+        0.8,
+        0.2
+      ],
+      "width_range": [
+        0.03,
+        0.05
+      ],
+      "height_range": [
+        0.03,
+        0.06
+      ],
+      "mass_range": [
+        0.03,
+        0.3
+      ],
+      "friction_range": [
+        0.6,
+        1.4
+      ],
+      "joint_damping_range": [
+        0.5,
+        2.0
+      ],
+      "obs_noise_range": [
+        0.0,
+        0.005
+      ],
+      "action_noise_range": [
+        0.0,
+        0.1
+      ],
+      "action_delay_range": [
+        0,
+        2
+      ],
+      "min_gap": 0.015
+    }
+  },
+  "n_envs": 4,
+  "total_timesteps": 5000000,
+  "seed": 0,
+  "ppo": {
+    "learning_rate": 0.0003,
+    "n_steps": 512,
+    "batch_size": 256,
+    "n_epochs": 10,
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "clip_range": 0.2,
+    "ent_coef": 0.0,
+    "policy_kwargs": {
+      "net_arch": [
+        256,
+        256
+      ],
+      "log_std_init": -0.5
+    }
+  }
+}

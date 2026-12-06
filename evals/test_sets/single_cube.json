@@ -1,0 +1,1195 @@
+{
+ "name": "single_cube",
+ "about": "One 4 cm cube anywhere in the Day 2-4 bin area, no noise. The Day 4 skill, moved around.",
+ "seed": [
+  20261205,
+  0
+ ],
+ "created": "2026-12-05",
+ "changes_from_training_ranges": {
+  "bin_inner_size": [
+   0.28,
+   0.28
+  ],
+  "n_objects": 1,
+  "min_objects": 1,
+  "shapes": [
+   "box"
+  ],
+  "width_range": null,
+  "height_range": null,
+  "mass_range": null,
+  "friction_range": [
+   1.0,
+   1.0
+  ],
+  "joint_damping_range": [
+   1.0,
+   1.0
+  ],
+  "obs_noise_range": [
+   0.0,
+   0.0
+  ],
+  "action_noise_range": [
+   0.0,
+   0.0
+  ],
+  "action_delay_range": [
+   0,
+   0
+  ]
+ },
+ "scenes": [
+  {
+   "objects": [
+    {
+     "shape": "box",
+     "size": [
+      0.04,
+      0.04,
+      0.04
+     ],
+     "mass": 0.05,
+     "friction": 1.0,
+     "x": 0.4747245754204904,
+     "y": 0.13560760039779948,
+     "yaw": -0.34607798695492287
+    }
+   ],
+   "target": 0,
+   "joint_damping": 1.0,
+   "obs_noise": 0.0,
+   "action_noise": 0.0,
+   "action_delay": 0,
+   "name": "single_cube/000"
+  },
+  {
+   "objects": [
+    {
+     "shape": "box",
+     "size": [
+      0.04,
+      0.04,
+      0.04
+     ],
+     "mass": 0.05,
+     "friction": 1.0,
+     "x": 0.46794121232130687,
+     "y": 0.2150907990952227,
+     "yaw": -1.9329774871114367
+    }
+   ],
+   "target": 0,
+   "joint_damping": 1.0,
+   "obs_noise": 0.0,
+   "action_noise": 0.0,
+   "action_delay": 0,
+   "name": "single_cube/001"
+  },
+  {
+   "objects": [
+    {
+     "shape": "box",
+     "size": [
+      0.04,
+      0.04,
+      0.04
+     ],
+     "mass": 0.05,
+     "friction": 1.0,
+     "x": 0.4576142575582767,
+     "y": 0.08816757602745351,
+     "yaw": 0.5288484165064715
+    }
+   ],
+   "target": 0,
+   "joint_damping": 1.0,
+   "obs_noise": 0.0,
+   "action_noise": 0.0,
+   "action_delay": 0,
+   "name": "single_cube/002"
+  },
+  {
+   "objects": [
+    {
+     "shape": "box",
+     "size": [
+      0.04,
+      0.04,
+      0.04
+     ],
+     "mass": 0.05,
+     "friction": 1.0,
+     "x": 0.5315426817484926,
+     "y": 0.1665344519653565,
+     "yaw": -2.234344887737084
+    }
+   ],
+   "target": 0,
+   "joint_damping": 1.0,
+   "obs_noise": 0.0,
+   "action_noise": 0.0,
+   "action_delay": 0,
+   "name": "single_cube/003"
+  },
+  {
+   "objects": [
+    {
+     "shape": "box",
+     "size": [
+      0.04,
+      0.04,
+      0.04
+     ],
+     "mass": 0.05,
+     "friction": 1.0,
+     "x": 0.46792862753113473,
+     "y": 0.16306597119199562,
+     "yaw": 0.8728141067471906
+    }
+   ],
+   "target": 0,
+   "joint_damping": 1.0,
+   "obs_noise": 0.0,
+   "action_noise": 0.0,
+   "action_delay": 0,
+   "name": "single_cube/004"
+  },
+  {
+   "objects": [
+    {
+     "shape": "box",
+     "size": [
+      0.04,
+      0.04,
+      0.04
+     ],
+     "mass": 0.05,
+     "friction": 1.0,
+     "x": 0.47952514469320484,
+     "y": 0.18414220951169638,
+     "yaw": -0.13614679370051697
+    }
+   ],
+   "target": 0,
+   "joint_damping": 1.0,
+   "obs_noise": 0.0,
+   "action_noise": 0.0,
+   "action_delay": 0,
+   "name": "single_cube/005"
+  },
+  {
+   "objects": [
+    {
+     "shape": "box",
+     "size": [
+      0.04,
+      0.04,
+      0.04
+     ],
+     "mass": 0.05,
+     "friction": 1.0,
+     "x": 0.4700676856827214,
+     "y": 0.14978158998315924,
+     "yaw": -0.5532698005071874
+    }
+   ],
+   "target": 0,
+   "joint_damping": 1.0,
+   "obs_noise": 0.0,
+   "action_noise": 0.0,
+   "action_delay": 0,
+   "name": "single_cube/006"
+  },
+  {
+   "objects": [
+    {
+     "shape": "box",
+     "size": [
+      0.04,
+      0.04,
+      0.04
+     ],
+     "mass": 0.05,
+     "friction": 1.0,
+     "x": 0.5178207959498373,
+     "y": 0.0857200662902616,
+     "yaw": 0.2741065385554169
+    }
+   ],
+   "target": 0,
+   "joint_damping": 1.0,
+   "obs_noise": 0.0,
+   "action_noise": 0.0,
+   "action_delay": 0,
+   "name": "single_cube/007"
+  },
+  {
+   "objects": [
+    {
+     "shape": "box",
+     "size": [
+      0.04,
+      0.04,
+      0.04
+     ],
+     "mass": 0.05,
+     "friction": 1.0,
+     "x": 0.5089833645103881,
+     "y": 0.1477367062273595,
+     "yaw": -2.1716564510703313
+    }
+   ],
+   "target": 0,
+   "joint_damping": 1.0,
+   "obs_noise": 0.0,
+   "action_noise": 0.0,
+   "action_delay": 0,
+   "name": "single_cube/008"
+  },
+  {
+   "objects": [
+    {
+     "shape": "box",
+     "size": [
+      0.04,
+      0.04,
+      0.04
+     ],
+     "mass": 0.05,
+     "friction": 1.0,
+     "x": 0.44284032926460304,
+     "y": 0.1849722583147758,
+     "yaw": 1.6789661372978752
+    }
+   ],
+   "target": 0,
+   "joint_damping": 1.0,
+   "obs_noise": 0.0,
+   "action_noise": 0.0,
+   "action_delay": 0,
+   "name": "single_cube/009"
+  },
+  {
+   "objects": [
+    {
+     "shape": "box",
+     "size": [
+      0.04,
+      0.04,
+      0.04
+     ],
+     "mass": 0.05,
+     "friction": 1.0,
+     "x": 0.5192031287469158,
+     "y": 0.10315944679961772,
+     "yaw": -1.518842140651939
+    }
+   ],
+   "target": 0,
+   "joint_damping": 1.0,
+   "obs_noise": 0.0,
+   "action_noise": 0.0,
+   "action_delay": 0,
+   "name": "single_cube/010"
+  },
+  {
+   "objects": [
+    {
+     "shape": "box",
+     "size": [
+      0.04,
+      0.04,
+      0.04
+     ],
+     "mass": 0.05,
+     "friction": 1.0,
+     "x": 0.46384673918797686,
+     "y": 0.12846751143189433,
+     "yaw": -1.6682384497527745
+    }
+   ],
+   "target": 0,
+   "joint_damping": 1.0,
+   "obs_noise": 0.0,
+   "action_noise": 0.0,
+   "action_delay": 0,
+   "name": "single_cube/011"
+  },
+  {
+   "objects": [
+    {
+     "shape": "box",
+     "size": [
+      0.04,
+      0.04,
+      0.04
+     ],
+     "mass": 0.05,
+     "friction": 1.0,
+     "x": 0.4941583210275519,
+     "y": 0.1085250938533287,
+     "yaw": 0.7737703127384208
+    }
+   ],
+   "target": 0,
+   "joint_damping": 1.0,
+   "obs_noise": 0.0,
+   "action_noise": 0.0,
+   "action_delay": 0,
+   "name": "single_cube/012"
+  },
+  {
+   "objects": [
+    {
+     "shape": "box",
+     "size": [
+      0.04,
+      0.04,
+      0.04
+     ],
+     "mass": 0.05,
+     "friction": 1.0,
+     "x": 0.5135837383395844,
+     "y": 0.16018386874469015,
+     "yaw": -0.3655051016914648
+    }
+   ],
+   "target": 0,
+   "joint_damping": 1.0,
+   "obs_noise": 0.0,
+   "action_noise": 0.0,
+   "action_delay": 0,
+   "name": "single_cube/013"
+  },
+  {
+   "objects": [
+    {
+     "shape": "box",
+     "size": [
+      0.04,
+      0.04,
+      0.04
+     ],
+     "mass": 0.05,
+     "friction": 1.0,
+     "x": 0.4605271147561085,
+     "y": 0.10637565231232976,
+     "yaw": -2.375802412181145
+    }
+   ],
+   "target": 0,
+   "joint_damping": 1.0,
+   "obs_noise": 0.0,
+   "action_noise": 0.0,
+   "action_delay": 0,
+   "name": "single_cube/014"
+  },
+  {
+   "objects": [
+    {
+     "shape": "box",
+     "size": [
+      0.04,
+      0.04,
+      0.04
+     ],
+     "mass": 0.05,
+     "friction": 1.0,
+     "x": 0.5315000705970101,
+     "y": 0.1801030852622127,
+     "yaw": 2.0152322770192406
+    }
+   ],
+   "target": 0,
+   "joint_damping": 1.0,
+   "obs_noise": 0.0,
+   "action_noise": 0.0,
+   "action_delay": 0,
+   "name": "single_cube/015"
+  },
+  {
+   "objects": [
+    {
+     "shape": "box",
+     "size": [
+      0.04,
+      0.04,
+      0.04
+     ],
+     "mass": 0.05,
+     "friction": 1.0,
+     "x": 0.4717645811506795,
+     "y": 0.11451258589157814,
+     "yaw": 1.7074183360268584
+    }
+   ],
+   "target": 0,
+   "joint_damping": 1.0,
+   "obs_noise": 0.0,
+   "action_noise": 0.0,
+   "action_delay": 0,
+   "name": "single_cube/016"
+  },
+  {
+   "objects": [
+    {
+     "shape": "box",
+     "size": [
+      0.04,
+      0.04,
+      0.04
+     ],
+     "mass": 0.05,
+     "friction": 1.0,
+     "x": 0.5151999156364001,
+     "y": 0.12751966067737017,
+     "yaw": -1.3667126672086103
+    }
+   ],
+   "target": 0,
+   "joint_damping": 1.0,
+   "obs_noise": 0.0,
+   "action_noise": 0.0,
+   "action_delay": 0,
+   "name": "single_cube/017"
+  },
+  {
+   "objects": [
+    {
+     "shape": "box",
+     "size": [
+      0.04,
+      0.04,
+      0.04
+     ],
+     "mass": 0.05,
+     "friction": 1.0,
+     "x": 0.48987924317583476,
+     "y": 0.10982413175444919,
+     "yaw": 0.603696981567599
+    }
+   ],
+   "target": 0,
+   "joint_damping": 1.0,
+   "obs_noise": 0.0,
+   "action_noise": 0.0,
+   "action_delay": 0,
+   "name": "single_cube/018"
+  },
+  {
+   "objects": [
+    {
+     "shape": "box",
+     "size": [
+      0.04,
+      0.04,
+      0.04
+     ],
+     "mass": 0.05,
+     "friction": 1.0,
+     "x": 0.5435511226931169,
+     "y": 0.200818619614634,
+     "yaw": -0.6679364667821726
+    }
+   ],
+   "target": 0,
+   "joint_damping": 1.0,
+   "obs_noise": 0.0,
+   "action_noise": 0.0,
+   "action_delay": 0,
+   "name": "single_cube/019"
+  },
+  {
+   "objects": [
+    {
+     "shape": "box",
+     "size": [
+      0.04,
+      0.04,
+      0.04
+     ],
+     "mass": 0.05,
+     "friction": 1.0,
+     "x": 0.5356267980181072,
+     "y": 0.12651922448498365,
+     "yaw": 1.2564257793655536
+    }
+   ],
+   "target": 0,
+   "joint_damping": 1.0,
+   "obs_noise": 0.0,
+   "action_noise": 0.0,
+   "action_delay": 0,
+   "name": "single_cube/020"
+  },
+  {
+   "objects": [
+    {
+     "shape": "box",
+     "size": [
+      0.04,
+      0.04,
+      0.04
+     ],
+     "mass": 0.05,
+     "friction": 1.0,
+     "x": 0.5607109254632049,
+     "y": 0.11287897679975817,
+     "yaw": -0.0055705217418187125
+    }
+   ],
+   "target": 0,
+   "joint_damping": 1.0,
+   "obs_noise": 0.0,
+   "action_noise": 0.0,
+   "action_delay": 0,
+   "name": "single_cube/021"
+  },
+  {
+   "objects": [
+    {
+     "shape": "box",
+     "size": [
+      0.04,
+      0.04,
+      0.04
+     ],
+     "mass": 0.05,
+     "friction": 1.0,
+     "x": 0.5265663759004041,
+     "y": 0.12748271063677008,
+     "yaw": -0.13585465521195772
+    }
+   ],
+   "target": 0,
+   "joint_damping": 1.0,
+   "obs_noise": 0.0,
+   "action_noise": 0.0,
+   "action_delay": 0,
+   "name": "single_cube/022"
+  },
+  {
+   "objects": [
+    {
+     "shape": "box",
+     "size": [
+      0.04,
+      0.04,
+      0.04
+     ],
+     "mass": 0.05,
+     "friction": 1.0,
+     "x": 0.54223536686734,
+     "y": 0.16459586052626288,
+     "yaw": 0.4975391028280347
+    }
+   ],
+   "target": 0,
+   "joint_damping": 1.0,
+   "obs_noise": 0.0,
+   "action_noise": 0.0,
+   "action_delay": 0,
+   "name": "single_cube/023"
+  },
+  {
+   "objects": [
+    {
+     "shape": "box",
+     "size": [
+      0.04,
+      0.04,
+      0.04
+     ],
+     "mass": 0.05,
+     "friction": 1.0,
+     "x": 0.4571520057645794,
+     "y": 0.11682317232490794,
+     "yaw": -1.2084418898918114
+    }
+   ],
+   "target": 0,
+   "joint_damping": 1.0,
+   "obs_noise": 0.0,
+   "action_noise": 0.0,
+   "action_delay": 0,
+   "name": "single_cube/024"
+  },
+  {
+   "objects": [
+    {
+     "shape": "box",
+     "size": [
+      0.04,
+      0.04,
+      0.04
+     ],
+     "mass": 0.05,
+     "friction": 1.0,
+     "x": 0.5356837763950655,
+     "y": 0.18932229944650308,
+     "yaw": 3.109016822572051
+    }
+   ],
+   "target": 0,
+   "joint_damping": 1.0,
+   "obs_noise": 0.0,
+   "action_noise": 0.0,
+   "action_delay": 0,
+   "name": "single_cube/025"
+  },
+  {
+   "objects": [
+    {
+     "shape": "box",
+     "size": [
+      0.04,
+      0.04,
+      0.04
+     ],
+     "mass": 0.05,
+     "friction": 1.0,
+     "x": 0.4952611170457867,
+     "y": 0.10513619443154942,
+     "yaw": 2.937351002754747
+    }
+   ],
+   "target": 0,
+   "joint_damping": 1.0,
+   "obs_noise": 0.0,
+   "action_noise": 0.0,
+   "action_delay": 0,
+   "name": "single_cube/026"
+  },
+  {
+   "objects": [
+    {
+     "shape": "box",
+     "size": [
+      0.04,
+      0.04,
+      0.04
+     ],
+     "mass": 0.05,
+     "friction": 1.0,
+     "x": 0.5671733232436313,
+     "y": 0.137435433656621,
+     "yaw": -2.3184504077922288
+    }
+   ],
+   "target": 0,
+   "joint_damping": 1.0,
+   "obs_noise": 0.0,
+   "action_noise": 0.0,
+   "action_delay": 0,
+   "name": "single_cube/027"
+  },
+  {
+   "objects": [
+    {
+     "shape": "box",
+     "size": [
+      0.04,
+      0.04,
+      0.04
+     ],
+     "mass": 0.05,
+     "friction": 1.0,
+     "x": 0.5432572734253507,
+     "y": 0.20194245063733285,
+     "yaw": 2.7141405185314564
+    }
+   ],
+   "target": 0,
+   "joint_damping": 1.0,
+   "obs_noise": 0.0,
+   "action_noise": 0.0,
+   "action_delay": 0,
+   "name": "single_cube/028"
+  },
+  {
+   "objects": [
+    {
+     "shape": "box",
+     "size": [
+      0.04,
+      0.04,
+      0.04
+     ],
+     "mass": 0.05,
+     "friction": 1.0,
+     "x": 0.5413050145783628,
+     "y": 0.12231730339036058,
+     "yaw": 2.1273347923412107
+    }
+   ],
+   "target": 0,
+   "joint_damping": 1.0,
+   "obs_noise": 0.0,
+   "action_noise": 0.0,
+   "action_delay": 0,
+   "name": "single_cube/029"
+  },
+  {
+   "objects": [
+    {
+     "shape": "box",
+     "size": [
+      0.04,
+      0.04,
+      0.04
+     ],
+     "mass": 0.05,
+     "friction": 1.0,
+     "x": 0.5507726000426835,
+     "y": 0.2098296903918952,
+     "yaw": -1.7662721691067085
+    }
+   ],
+   "target": 0,
+   "joint_damping": 1.0,
+   "obs_noise": 0.0,
+   "action_noise": 0.0,
+   "action_delay": 0,
+   "name": "single_cube/030"
+  },
+  {
+   "objects": [
+    {
+     "shape": "box",
+     "size": [
+      0.04,
+      0.04,
+      0.04
+     ],
+     "mass": 0.05,
+     "friction": 1.0,
+     "x": 0.5279673858189735,
+     "y": 0.11056943230782307,
+     "yaw": -2.521959645092665
+    }
+   ],
+   "target": 0,
+   "joint_damping": 1.0,
+   "obs_noise": 0.0,
+   "action_noise": 0.0,
+   "action_delay": 0,
+   "name": "single_cube/031"
+  },
+  {
+   "objects": [
+    {
+     "shape": "box",
+     "size": [
+      0.04,
+      0.04,
+      0.04
+     ],
+     "mass": 0.05,
+     "friction": 1.0,
+     "x": 0.5498882951437741,
+     "y": 0.17315729180938705,
+     "yaw": -1.5520809427533375
+    }
+   ],
+   "target": 0,
+   "joint_damping": 1.0,
+   "obs_noise": 0.0,
+   "action_noise": 0.0,
+   "action_delay": 0,
+   "name": "single_cube/032"
+  },
+  {
+   "objects": [
+    {
+     "shape": "box",
+     "size": [
+      0.04,
+      0.04,
+      0.04
+     ],
+     "mass": 0.05,
+     "friction": 1.0,
+     "x": 0.5230208100787314,
+     "y": 0.08819538194135307,
+     "yaw": 0.5787453086863574
+    }
+   ],
+   "target": 0,
+   "joint_damping": 1.0,
+   "obs_noise": 0.0,
+   "action_noise": 0.0,
+   "action_delay": 0,
+   "name": "single_cube/033"
+  },
+  {
+   "objects": [
+    {
+     "shape": "box",
+     "size": [
+      0.04,
+      0.04,
+      0.04
+     ],
+     "mass": 0.05,
+     "friction": 1.0,
+     "x": 0.5195158923893367,
+     "y": 0.1651735046894791,
+     "yaw": -0.4173119189879806
+    }
+   ],
+   "target": 0,
+   "joint_damping": 1.0,
+   "obs_noise": 0.0,
+   "action_noise": 0.0,
+   "action_delay": 0,
+   "name": "single_cube/034"
+  },
+  {
+   "objects": [
+    {
+     "shape": "box",
+     "size": [
+      0.04,
+      0.04,
+      0.04
+     ],
+     "mass": 0.05,
+     "friction": 1.0,
+     "x": 0.5070096872996852,
+     "y": 0.1360396638490254,
+     "yaw": 1.0507194588530133
+    }
+   ],
+   "target": 0,
+   "joint_damping": 1.0,
+   "obs_noise": 0.0,
+   "action_noise": 0.0,
+   "action_delay": 0,
+   "name": "single_cube/035"
+  },
+  {
+   "objects": [
+    {
+     "shape": "box",
+     "size": [
+      0.04,
+      0.04,
+      0.04
+     ],
+     "mass": 0.05,
+     "friction": 1.0,
+     "x": 0.49026983686963715,
+     "y": 0.12834658422001866,
+     "yaw": -0.12456901234202
+    }
+   ],
+   "target": 0,
+   "joint_damping": 1.0,
+   "obs_noise": 0.0,
+   "action_noise": 0.0,
+   "action_delay": 0,
+   "name": "single_cube/036"
+  },
+  {
+   "objects": [
+    {
+     "shape": "box",
+     "size": [
+      0.04,
+      0.04,
+      0.04
+     ],
+     "mass": 0.05,
+     "friction": 1.0,
+     "x": 0.5252930597115656,
+     "y": 0.11252709460385547,
+     "yaw": -1.8829862389267746
+    }
+   ],
+   "target": 0,
+   "joint_damping": 1.0,
+   "obs_noise": 0.0,
+   "action_noise": 0.0,
+   "action_delay": 0,
+   "name": "single_cube/037"
+  },
+  {
+   "objects": [
+    {
+     "shape": "box",
+     "size": [
+      0.04,
+      0.04,
+      0.04
+     ],
+     "mass": 0.05,
+     "friction": 1.0,
+     "x": 0.43180802472444624,
+     "y": 0.11102868834877025,
+     "yaw": -2.4185489006703946
+    }
+   ],
+   "target": 0,
+   "joint_damping": 1.0,
+   "obs_noise": 0.0,
+   "action_noise": 0.0,
+   "action_delay": 0,
+   "name": "single_cube/038"
+  },
+  {
+   "objects": [
+    {
+     "shape": "box",
+     "size": [
+      0.04,
+      0.04,
+      0.04
+     ],
+     "mass": 0.05,
+     "friction": 1.0,
+     "x": 0.4724206000559536,
+     "y": 0.14827538088995992,
+     "yaw": -2.9154834990779266
+    }
+   ],
+   "target": 0,
+   "joint_damping": 1.0,
+   "obs_noise": 0.0,
+   "action_noise": 0.0,
+   "action_delay": 0,
+   "name": "single_cube/039"
+  },
+  {
+   "objects": [
+    {
+     "shape": "box",
+     "size": [
+      0.04,
+      0.04,
+      0.04
+     ],
+     "mass": 0.05,
+     "friction": 1.0,
+     "x": 0.46556557470071797,
+     "y": 0.1021948728243385,
+     "yaw": 2.4919046768168682
+    }
+   ],
+   "target": 0,
+   "joint_damping": 1.0,
+   "obs_noise": 0.0,
+   "action_noise": 0.0,
+   "action_delay": 0,
+   "name": "single_cube/040"
+  },
+  {
+   "objects": [
+    {
+     "shape": "box",
+     "size": [
+      0.04,
+      0.04,
+      0.04
+     ],
+     "mass": 0.05,
+     "friction": 1.0,
+     "x": 0.54640293363581,
+     "y": 0.16500525631507748,
+     "yaw": 1.027053394603704
+    }
+   ],
+   "target": 0,
+   "joint_damping": 1.0,
+   "obs_noise": 0.0,
+   "action_noise": 0.0,
+   "action_delay": 0,
+   "name": "single_cube/041"
+  },
+  {
+   "objects": [
+    {
+     "shape": "box",
+     "size": [
+      0.04,
+      0.04,
+      0.04
+     ],
+     "mass": 0.05,
+     "friction": 1.0,
+     "x": 0.48650515265398586,
+     "y": 0.1709468421662045,
+     "yaw": 2.896090396215871
+    }
+   ],
+   "target": 0,
+   "joint_damping": 1.0,
+   "obs_noise": 0.0,
+   "action_noise": 0.0,
+   "action_delay": 0,
+   "name": "single_cube/042"
+  },
+  {
+   "objects": [
+    {
+     "shape": "box",
+     "size": [
+      0.04,
+      0.04,
+      0.04
+     ],
+     "mass": 0.05,
+     "friction": 1.0,
+     "x": 0.47700791414587657,
+     "y": 0.1426594933810303,
+     "yaw": -0.0637770193345717
+    }
+   ],
+   "target": 0,
+   "joint_damping": 1.0,
+   "obs_noise": 0.0,
+   "action_noise": 0.0,
+   "action_delay": 0,
+   "name": "single_cube/043"
+  },
+  {
+   "objects": [
+    {
+     "shape": "box",
+     "size": [
+      0.04,
+      0.04,
+      0.04
+     ],
+     "mass": 0.05,
+     "friction": 1.0,
+     "x": 0.4783321126838262,
+     "y": 0.08690144957551343,
+     "yaw": -0.8376664366714741
+    }
+   ],
+   "target": 0,
+   "joint_damping": 1.0,
+   "obs_noise": 0.0,
+   "action_noise": 0.0,
+   "action_delay": 0,
+   "name": "single_cube/044"
+  },
+  {
+   "objects": [
+    {
+     "shape": "box",
+     "size": [
+      0.04,
+      0.04,
+      0.04
+     ],
+     "mass": 0.05,
+     "friction": 1.0,
+     "x": 0.5240953993690755,
+     "y": 0.16438360784016653,
+     "yaw": 1.0106443606962294
+    }
+   ],
+   "target": 0,
+   "joint_damping": 1.0,
+   "obs_noise": 0.0,
+   "action_noise": 0.0,
+   "action_delay": 0,
+   "name": "single_cube/045"
+  },
+  {
+   "objects": [
+    {
+     "shape": "box",
+     "size": [
+      0.04,
+      0.04,
+      0.04
+     ],
+     "mass": 0.05,
+     "friction": 1.0,
+     "x": 0.5290662594428357,
+     "y": 0.215569648647139,
+     "yaw": -2.032838672862888
+    }
+   ],
+   "target": 0,
+   "joint_damping": 1.0,
+   "obs_noise": 0.0,
+   "action_noise": 0.0,
+   "action_delay": 0,
+   "name": "single_cube/046"
+  },
+  {
+   "objects": [
+    {
+     "shape": "box",
+     "size": [
+      0.04,
+      0.04,
+      0.04
+     ],
+     "mass": 0.05,
+     "friction": 1.0,
+     "x": 0.5623182621818414,
+     "y": 0.12677012003033894,
+     "yaw": 0.47383240105306657
+    }
+   ],
+   "target": 0,
+   "joint_damping": 1.0,
+   "obs_noise": 0.0,
+   "action_noise": 0.0,
+   "action_delay": 0,
+   "name": "single_cube/047"
+  },
+  {
+   "objects": [
+    {
+     "shape": "box",
+     "size": [
+      0.04,
+      0.04,
+      0.04
+     ],
+     "mass": 0.05,
+     "friction": 1.0,
+     "x": 0.5612022369714114,
+     "y": 0.13407874681933174,
+     "yaw": -1.5536827476944406
+    }
+   ],
+   "target": 0,
+   "joint_damping": 1.0,
+   "obs_noise": 0.0,
+   "action_noise": 0.0,
+   "action_delay": 0,
+   "name": "single_cube/048"
+  },
+  {
+   "objects": [
+    {
+     "shape": "box",
+     "size": [
+      0.04,
+      0.04,
+      0.04
+     ],
+     "mass": 0.05,
+     "friction": 1.0,
+     "x": 0.5316409449210714,
+     "y": 0.16672336519573178,
+     "yaw": -0.3628107747799607
+    }
+   ],
+   "target": 0,
+   "joint_damping": 1.0,
+   "obs_noise": 0.0,
+   "action_noise": 0.0,
+   "action_delay": 0,
+   "name": "single_cube/049"
+  }
+ ]
+}
