@@ -3,7 +3,7 @@
 -r requirements.txt
 mujoco==4.1.0
 mujoco-mjx==4.1.0
-jax[cuda12]==0.12.1
+jax[cuda13]==0.12.1   # Colab now uses CUDA 13
 brax==0.14.2
 playground==0.2.0   # the JAX/MJX MuJoCo Playground (1.x moved to PyTorch)
 ml_collections
