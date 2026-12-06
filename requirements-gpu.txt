@@ -1,9 +1,15 @@
 # GPU training (Colab / Linux + NVIDIA). CPU work only needs requirements.txt.
-# Versions pinned to the combination tested together (Dec 2026).
+# Versions pinned to the combination tested together (Dec 2026). Colab comes
+# with older JAX/Flax preinstalled, so these must be forced to these versions.
 -r requirements.txt
 mujoco==4.1.0
 mujoco-mjx==4.1.0
 jax[cuda13]==0.12.1   # Colab now uses CUDA 13
+flax==0.12.12
+optax==0.2.9
+orbax-checkpoint==0.12.13
+tensorstore==0.1.87
+etils==1.15.0
 brax==0.14.2
-playground==0.2.0   # the JAX/MJX MuJoCo Playground (1.x moved to PyTorch)
+playground==0.2.0     # the JAX/MJX MuJoCo Playground (1.x moved to PyTorch)
 ml_collections
