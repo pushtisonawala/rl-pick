@@ -132,7 +132,7 @@ seed, are never read by training, and are fingerprinted in `manifest.json`:
 | `python evals/make_test_sets.py` | builds the test sets (refuses to overwrite them) |
 | `python evals/run_test_sets.py --policy heuristic` | scores a policy on every set (`--run runs/X` for SB3, `--brax-ckpt` for Brax) |
 
-First scores (lift): hand-written policy 100 / 62 / 62 / 24 / 52 % on the five
+First scores (lift): hand-written policy 100 / 74 / 80 / 33 / 56 % on the five
 sets; the Day 4 agent 0 % on `single_cube`: it memorised its one position.
 
 ## Day 6: GPU version (MJX) and Brax PPO
@@ -153,11 +153,12 @@ GPU extras: `pip install -r requirements-gpu.txt` (versions pinned to the
 tested combination; the training script carries a one-line shim because Brax
 0.14.2 still calls a function JAX 0.12 removed).
 
-Parity result (100 scenes, lift, noise off): first observations identical
-(max difference 1.2e-7), rewards over the first 40 steps equal to 1.6e-5,
-success flag agrees in 95 % of scenes, episode reward within 0.6 % (median).
-MJX succeeds slightly less often (68 % vs 73 %) because it replays the CPU's
-actions open-loop and cannot correct small contact differences after a grasp.
+Parity result (100 scenes, lift, noise off, simple gripper collisions):
+first observations identical (max difference 1.2e-7), rewards over the first
+40 steps equal to 1.6e-5, success flag agrees in 96 % of scenes, episode
+reward within 0.5 % (median). MJX succeeds slightly less often (85 % vs 89 %)
+because it replays the CPU's actions open-loop and cannot correct small
+contact differences after a grasp. Also passed on Colab's T4 GPU (10 scenes).
 
 The `--smoke` run compiled, trained 800 steps and saved a checkpoint on a
 2-core, 8 GB CPU machine (it then ran out of memory compiling the final
@@ -222,6 +223,16 @@ matrix diagonal) are written by formula; a test checks them against
 
 **Why boxes and spheres, not cylinders.** MJX cannot collide cylinders with
 boxes or meshes, so a cylinder would fall through the bin on the GPU.
+
+**Why the gripper collides as boxes in the randomised setting.** The first
+Colab run made about one evaluation per hour: each scene had ~1,000 possible
+contacts, mostly the hand's and fingers' detailed shapes against 5 object
+slots. Now the hand collides as its bounding box and each finger as a box
+trimmed level with its pad, plus the two main pads (`simple_gripper_collisions`).
+Measured: about 4x faster in MJX, and the hand-written policy grips better than
+with the detailed shapes (74 vs 62 % on `single_object`). A first try with
+untrimmed finger boxes was as fast but gripped worse (39 %): they stuck out
+3 mm past the pads.
 
 **Why arm-link collisions are off.** The links never reach the table or bin in
 this task, and their detailed meshes made MJX many times slower. Hand and

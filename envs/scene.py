@@ -108,6 +108,13 @@ class SceneParams:
     # shapes makes the GPU version (MJX) many times slower.
     arm_collisions: bool = False
 
+    # Simple gripper collisions: the hand and each finger collide as a box
+    # (fingers trimmed level with their pads) plus the two finger pads that do
+    # the gripping. They still look the same. The detailed shapes create
+    # ~1000 possible contacts per scene; this makes the GPU version about 4x
+    # faster and grips as well. Off for the Day 2-4 scene, on for Day 5+.
+    simple_gripper_collisions: bool = False
+
     # Sampler rules.
     wall_margin: float = 0.07  # object centres stay this far from the inner walls (room for the open fingers)
     min_gap: float = 0.02  # free space kept between any two objects
@@ -435,6 +442,9 @@ def build_scene_spec(params: SceneParams) -> mujoco.MjSpec:
             for geom in spec.body(name).geoms:
                 geom.contype, geom.conaffinity = 0, 0
 
+    if params.simple_gripper_collisions:
+        simplify_gripper_collisions(spec)
+
     # Object slots. A "free joint" lets a body move and turn in every
     # direction, so it can fall, slide and be carried. Each slot has a box and
     # a sphere shape; PickScene.apply() sizes them for each scene.
@@ -455,6 +465,69 @@ def build_scene_spec(params: SceneParams) -> mujoco.MjSpec:
     for key in spec.keys:
         key.qpos = list(key.qpos) + slot_qpos
     return spec
+
+
+def _bounding_box(model: mujoco.MjModel, geom: int) -> tuple[np.ndarray, np.ndarray]:
+    """A mesh's bounding box in its body's frame: (centre, half-size)."""
+    rot = np.zeros(9)
+    mujoco.mju_quat2Mat(rot, model.geom_quat[geom])
+    rot = rot.reshape(3, 3)
+    centre = model.geom_pos[geom] + rot @ model.geom_aabb[geom, :3]
+    half = np.abs(rot) @ model.geom_aabb[geom, 3:]
+    return centre, half
+
+
+def simplify_gripper_collisions(spec: mujoco.MjSpec) -> None:
+    """Swap the hand's and fingers' detailed collision shapes for boxes.
+
+    hand     its detailed shape becomes its bounding box
+    fingers  each detailed shape becomes its bounding box, trimmed so its
+             inner face lines up with the finger pad: the pads still do the
+             gripping, as on the real robot (an untrimmed box sticks out 3 mm
+             past the pads and grips worse)
+    pads     the two main pads stay; the 8 tiny edge pads go
+
+    Measured on the test sets with the hand-written policy, this grips as
+    well as the detailed shapes (slightly better) and makes the GPU version
+    about 4x faster. Visual shapes are not touched.
+    """
+    ref = panda_spec().compile()  # to read the detailed shapes' sizes
+
+    def collidable(body_id, geom_type):
+        return [g for g in range(ref.ngeom) if ref.geom_bodyid[g] == body_id
+                and (ref.geom_contype[g] or ref.geom_conaffinity[g]) and ref.geom_type[g] == geom_type]
+
+    for body_name in ["hand", "left_finger", "right_finger"]:
+        body = spec.body(body_name)
+        for geom in body.geoms:
+            if not (geom.contype or geom.conaffinity):
+                continue
+            if geom.type == mujoco.mjtGeom.mjGEOM_MESH or (geom.type == BOX and geom.size[0] < 0.005):
+                geom.contype, geom.conaffinity = 0, 0
+
+        body_id = ref.body(body_name).id
+        mesh = collidable(body_id, mujoco.mjtGeom.mjGEOM_MESH)[0]
+        centre, half = _bounding_box(ref, mesh)
+        if body_name != "hand":
+            # Trim along the closing direction (the finger joint's axis) so the
+            # box's inner face is level with the pad's inner face.
+            pad = [g for g in collidable(body_id, BOX) if ref.geom_size[g][0] >= 0.005][0]
+            joint = [j for j in range(ref.njnt) if ref.jnt_bodyid[j] == body_id][0]
+            axis = int(np.argmax(np.abs(ref.jnt_axis[joint])))
+            rot = np.zeros(9)
+            mujoco.mju_quat2Mat(rot, ref.geom_quat[pad])
+            pad_half = np.abs(rot.reshape(3, 3)) @ ref.geom_size[pad]
+            inward = np.sign(ref.geom_pos[pad][axis] - centre[axis])
+            pad_inner = ref.geom_pos[pad][axis] + inward * pad_half[axis]
+            box_inner = centre[axis] + inward * half[axis]
+            outer = centre[axis] - inward * half[axis]
+            if inward * (box_inner - pad_inner) > 0:
+                half[axis] = abs(pad_inner - outer) / 2
+                centre[axis] = (pad_inner + outer) / 2
+        body.add_geom(
+            name=f"{body_name}_collision_box", type=BOX, size=half, pos=centre,
+            rgba=[0, 0, 0, 0], group=3, friction=ref.geom_friction[mesh],
+        )
 
 
 class PickScene:

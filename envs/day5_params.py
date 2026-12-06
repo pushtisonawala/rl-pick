@@ -22,6 +22,7 @@ DAY5_PARAMS = dict(
     action_noise_range=(0.0, 0.1),  # up to 10% of a full action
     action_delay_range=(0, 2),  # up to 2 steps (100 ms) late
     min_gap=0.015,
+    simple_gripper_collisions=True,  # ~4x faster on the GPU (see SceneParams)
 )
 
 

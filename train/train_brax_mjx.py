@@ -56,9 +56,9 @@ TRAIN_BANK_SEED = 1  # training scenes (the test sets use their own seed, never 
 VALID_BANK_SEED = 2  # validation scenes, only for evaluations during training
 
 FULL = dict(  # close to MuJoCo Playground's Panda pick-cube settings
-    num_timesteps=50_000_000, num_envs=2048, batch_size=512, num_minibatches=32,
+    num_timesteps=30_000_000, num_envs=2048, batch_size=512, num_minibatches=32,
     unroll_length=10, num_updates_per_batch=8, learning_rate=1e-3, entropy_cost=1e-2,
-    discounting=0.97, reward_scaling=1.0, num_evals=20, num_eval_envs=256,
+    discounting=0.97, reward_scaling=1.0, num_evals=16, num_eval_envs=256,
     bank_size=20_000, valid_size=512, episode_length=150, hidden=(256, 256, 256),
 )
 SMOKE = dict(  # just enough to prove it compiles, trains and saves (CPU, minutes)
